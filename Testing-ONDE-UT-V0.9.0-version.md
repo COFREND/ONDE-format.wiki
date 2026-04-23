@@ -10,4 +10,4 @@ Mark Sutcliffe, Mark.Sutcliffe@twi.co.uk| TWI | |
 Abdeldjalil Bennecer, a.bennecer@qu.edu.qa | Qatar University|
 Nandu Vellal, info@naurava.com | Naurava| Conduct Testing of the ONDE format|
 David Lines, david.lines@strath.ac.uk| University of Strathclyde - Centre for Ultrasonic Engineering(CUE)| |
-
+Marc Grenier, mgrenier@eddyfi.com | Eddyfi Technologies| | 
